@@ -13,7 +13,10 @@ export const Providers = ({ children }: Props) => {
   return (
     <QueryClientProvider client={queryClient}>
       {children}
-      <ReactQueryDevtools initialIsOpen={false} position="bottom" />
+      <ReactQueryDevtools
+        initialIsOpen={false}
+        position="bottom"
+      />
     </QueryClientProvider>
   );
 };
